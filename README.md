@@ -4,12 +4,16 @@ feel free to write new ideas or some bugs with screens or without to our Email: 
 really thanks if you wrote smth to email we are trying to improve supernova and we count on YOU
 we read ALL emails from customers
 
+
 #   Install:    bash supernova-install.sh
 #   Uninstall:  bash supernova-install.sh --uninstall
 #   Problems:   bash supernova-install.sh --doctor
 
+
 status: rebuilding for other desktop environments / 20 december 2026
+
 current state: rebuilding for KDE plasma / 20 december 2026
+
 
 VERSIONS:
 

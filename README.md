@@ -7,3 +7,11 @@ we read ALL emails from customers
 #   Install:    bash supernova-install.sh
 #   Uninstall:  bash supernova-install.sh --uninstall
 #   Problems:   bash supernova-install.sh --doctor
+
+status: rebuilding for other desktop environments / 20 december 2026
+current state: rebuilding for KDE plasma / 20 december 2026
+
+VERSIONS:
+v1.2: added support to most distros that are using GNOME  <--CURRENT / 20 december 2026
+v1.1: rebuilt in rust
+v1: working arch on GNOME with wayland built shell

@@ -17,6 +17,8 @@ current state: rebuilding for KDE plasma / 20 december 2026
 
 VERSIONS:
 
-v1.1: rebuilt in rust <--CURRENT / 20 december 2026
+v1.2: most gnome distros <-- CURRENT / 20 december 2026
 
-v1: working arch on GNOME with wayland built shell
+v1.1: rebuilt in rust / 16 december 2026
+
+v1: working arch on GNOME with wayland built shell / 13 december 2026

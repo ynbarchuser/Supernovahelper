@@ -12,6 +12,7 @@ status: rebuilding for other desktop environments / 20 december 2026
 current state: rebuilding for KDE plasma / 20 december 2026
 
 VERSIONS:
+
 v1.2: added support to most distros that are using GNOME  <--CURRENT / 20 december 2026
 
 v1.1: rebuilt in rust

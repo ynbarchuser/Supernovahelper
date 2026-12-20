@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Supernova 1.0 - local AI assistant for GNOME on Wayland. One file.
+# Supernova 1.1 - local AI assistant for GNOME on Wayland. One file.
 #   Install:    bash supernova-install.sh
 #   Uninstall:  bash supernova-install.sh --uninstall
 #   Problems:   bash supernova-install.sh --doctor

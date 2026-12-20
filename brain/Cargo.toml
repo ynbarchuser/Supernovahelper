@@ -1,0 +1,18 @@
+[package]
+name = "supernova-brain"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+serde_json = "1"
+ureq = { version = "2", features = ["json"] }
+base64 = "0.22"
+regex = "1"
+libc = "0.2"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

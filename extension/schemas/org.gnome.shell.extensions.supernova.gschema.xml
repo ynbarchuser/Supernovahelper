@@ -1,0 +1,15 @@
+<schemalist>
+ <schema id="org.gnome.shell.extensions.supernova" path="/org/gnome/shell/extensions/supernova/">
+  <key name="model-dir" type="s"><default>'~/Supernova/models'</default></key>
+  <key name="model" type="s"><default>''</default></key>
+  <key name="autopilot" type="b"><default>false</default></key>
+  <key name="live" type="b"><default>false</default></key>
+  <key name="hot-corner" type="b"><default>false</default></key>
+  <key name="idle-minutes" type="i"><default>3</default></key>
+  <key name="context-size" type="i"><default>16384</default></key>
+  <key name="max-steps" type="i"><default>25</default></key>
+  <key name="extra-args" type="s"><default>''</default></key>
+  <key name="toggle-key" type="as"><default>['F3']</default></key>
+  <key name="stop-key" type="as"><default>['&lt;Super&gt;&lt;Shift&gt;Escape']</default></key>
+ </schema>
+</schemalist>

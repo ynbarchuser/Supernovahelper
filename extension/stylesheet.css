@@ -1,0 +1,61 @@
+.sn-panel {
+    border-radius: 28px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background-color: rgba(38, 28, 78, 0.97);
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
+    padding: 16px;
+    spacing: 12px;
+    color: #f5f3ff;
+}
+.sn-thinking { border: 1px solid rgba(196, 181, 253, 0.85); }
+.sn-head { spacing: 8px; }
+.sn-titles { padding-left: 4px; }
+.sn-title { font-size: 16px; font-weight: bold; color: #ffffff; }
+.sn-status { font-size: 11px; color: rgba(231, 226, 255, 0.66); }
+.sn-round {
+    width: 32px; height: 32px; border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.09); color: #ece9ff;
+    border: 1px solid rgba(255, 255, 255, 0.12); transition-duration: 160ms;
+}
+.sn-round:hover, .sn-round:focus { background-color: rgba(255, 255, 255, 0.22); }
+.sn-round.sn-on { background-color: #e4ddff; color: #2b1f5c; }
+.sn-chat { spacing: 8px; padding: 4px 2px; }
+.sn-welcome { spacing: 8px; padding-top: 26px; }
+.sn-hello { font-size: 19px; font-weight: bold; text-align: center; padding: 8px 0 14px 0; color: #ffffff; }
+.sn-chip {
+    border-radius: 16px; padding: 10px 16px; margin: 0 28px; color: #f1eeff;
+    background-color: rgba(255, 255, 255, 0.09); border: 1px solid rgba(255, 255, 255, 0.13);
+    transition-duration: 160ms;
+}
+.sn-chip:hover, .sn-chip:focus { background-color: rgba(255, 255, 255, 0.2); }
+.sn-msg { padding: 0; }
+.sn-text { padding: 10px 14px; border-radius: 18px; font-size: 13px; }
+.sn-me .sn-text { background-color: #6a58d6; color: #ffffff; margin-left: 56px; }
+.sn-ai .sn-text { background-color: rgba(255, 255, 255, 0.13); color: #f8f7ff; margin-right: 36px; }
+.sn-step .sn-text { color: rgba(222, 215, 255, 0.72); font-size: 11px; padding: 2px 14px; }
+.sn-err .sn-text { background-color: rgba(190, 60, 100, 0.45); color: #ffe9f0; margin-right: 24px; }
+.sn-bar { spacing: 8px; }
+.sn-entry {
+    border-radius: 22px; padding: 12px 18px; font-size: 14px; color: #ffffff;
+    background-color: rgba(10, 6, 28, 0.38); border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.sn-entry:focus { border: 1px solid rgba(206, 194, 255, 0.8); }
+.sn-send { width: 42px; height: 42px; border-radius: 21px; background-color: #e4ddff; color: #2b1f5c; transition-duration: 160ms; }
+.sn-send:hover { background-color: #ffffff; }
+.sn-hud { color: #f5f3ff; }
+.sn-cards { spacing: 8px; }
+.sn-card {
+    border-radius: 20px; padding: 12px 14px; spacing: 8px; color: #f5f3ff;
+    background-color: rgba(38, 26, 70, 0.94); border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.sn-card-head { spacing: 10px; }
+.sn-card-title { font-weight: bold; font-size: 13px; }
+.sn-card-detail { font-size: 11px; color: rgba(231, 226, 255, 0.75); }
+.sn-count { font-size: 22px; font-weight: bold; color: #ffffff; font-feature-settings: "tnum"; }
+.sn-card-buttons { spacing: 6px; }
+.sn-pill { border-radius: 14px; padding: 5px 14px; font-size: 12px; font-weight: bold; background-color: rgba(255, 255, 255, 0.13); color: #ffffff; }
+.sn-pill:hover, .sn-pill:focus { background-color: rgba(255, 255, 255, 0.26); }
+.sn-pill.sn-blue { background-color: #6f5ce0; }
+.sn-pill.sn-red { background-color: #a83c66; }
+.sn-panel-time { padding-left: 4px; font-size: 12px; font-feature-settings: "tnum"; max-width: 200px; }

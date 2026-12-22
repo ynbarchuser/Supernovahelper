@@ -12,7 +12,7 @@ we read ALL emails from customers
 
 status: rebuilding for other desktop environments / 20 december 2026
 
-current state: rebuilding for KDE plasma / 20 december 2026
+current state: rebuilding for KDE plasma / 22 december 2026
 
 
 VERSIONS:

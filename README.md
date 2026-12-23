@@ -10,14 +10,14 @@ we read ALL emails from customers
 #   Problems:   bash supernova-install.sh --doctor
 
 
-status: rebuilding for other desktop environments / 20 december 2026
-
-current state: rebuilding for KDE plasma / 22 december 2026
+status: adding voice support / 23 december 2026
 
 
 VERSIONS:
 
-v1.2: most gnome distros <-- CURRENT / 20 december 2026
+v1.3: Universal release that detects if you using KDE or GNOME <-- CURRENT / 23 december 2026
+
+v1.2: most gnome distros / 20 december 2026
 
 v1.1: rebuilt in rust / 16 december 2026
 

@@ -10,12 +10,14 @@ we read ALL emails from customers
 #   Problems:   bash supernova-install.sh --doctor
 
 
-status: adding voice support / 23 december 2026
+status: adding better voice support / 24 december 2026
 
 
 VERSIONS:
 
-v1.3: Universal release that detects if you using KDE or GNOME <-- CURRENT / 23 december 2026
+v1.4: voice mode added(may not work idk) <-- CURRENT / 24 december 2026
+
+v1.3: Universal release that detects if you using KDE or GNOME / 23 december 2026
 
 v1.2: most gnome distros / 20 december 2026
 
